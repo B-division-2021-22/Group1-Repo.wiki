@@ -1,6 +1,6 @@
 # 1.Problem Definition
 ## Need Statement:
-A belagavi based industry needs an automatic or semi-automatic system to reduce human effort and safety while loading-unloading the raw materials into production system to decrease the production time and increase the quality.
+A belagavi based industry needs an automatic or semi-automatic loading & unloading machine to increase productivity, reduce human effort and improve the safety during the manufacturing.
 
 ### 1.1 Question and Answer
                   Table 1:Questions and answers
@@ -8,23 +8,24 @@ A belagavi based industry needs an automatic or semi-automatic system to reduce 
 |slno|Questions|Answer|Objection/Function/Constraints|
 |----|---------|------|------------------------------|
 |01|Should the machine be automatic or semi-automatic?|The machine should be semi-automatic|Objective|
-|01|Machine should be portable or fixed|The machine shoulc be portable|Objective|
-|03|Do you need any manual help|1 to 3|Function|
-|04|What should be the specific work for the machine|Loading and unloading|Function|
-|05|What should be the budget of the machine|Below 3000/-|Constraint|
-|06|At a time how many products should be loaded|One at a time|Constraint|
-|07|What should be the size of the machine?|2ft X 2ft|Contraint|
-|08|It should be user-friendly or not?|Yes|Objective|
-|09|What other feature do you expect|Should have an inclination for easy passing of product|Function|
+|02|Machine should be portable or fixed|The machine shoulc be portable|Objective|
+|03|What should be the specific work for the machine|Loading and unloading|Function|
+|04|What should be the budget of the machine|less than 3000/-|Constraint|
+|05|At a time how many products should be loaded|One at a time|Constraint|
+|06|What should be the size of the machine?|2ft X 2ft|Contraint|
+|07|It should be user-friendly or not?|Yes|Objective|
+|08|Do you need any indiaction for work in process?|Yes|Function|
+|09|Do you need any obsctele detection sysytem?|Yes|Function|
+|10|what should be maximum weight of machine|1kg|constraint|
 # 1.2 Basic Survey and Requirements
                  Table 2:Observation from a literature survey
 |slno|Observation from surveys|Requirements|
 |----|------------------------|------------|
 |1.|Weight of machine|It should be easy to carry and transportable|
-|2.|Number of operations|
+|2.|Number of operations|The machine should work fine for atleast 20-25 attempts|
 |3.|Cost|Machine should be built with minimum budget|
-|4.|
-|5.|Materials to be used|
+|4.|No. of load and unload to be done|
+|5.|Materials to be used|Acrylic|
 
 # 1.3 Identifying Client's Objectives
 Step 1:Prepare a list design objectives
@@ -36,7 +37,7 @@ Step 1:Prepare a list design objectives
 |02|Machine should be Portable|
 |03|Machine should be user-friendly|
 ### Problem definiton version 1.1:-
-Design a semi-automatic loading and unloading machine which is able to do accurate loading and unloading process,which should be portable and user-friendly.
+An Industrialist need a semi-automated loading and unloading machine, which should be portable and user friendly with easy palcing of product in any direction.
 ## 1.4 Identify Constriants
 Step 1:Prepare a list of design constraints
 
