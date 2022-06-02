@@ -1,6 +1,6 @@
 # 1.Problem Definition
 ## Need Statement:
-A belagavi based industry needs an automatic or semi-automatic loading & unloading machine to increase productivity, reduce human effort and improve the safety during the manufacturing.
+A Belagavi based industry needs an automatic or semi-automatic loading & unloading machine to increase productivity, reduce human effort and improve the safety during the manufacturing.
 
 ### 1.1 Question and Answer
                   Table 1:Questions and answers
@@ -10,9 +10,9 @@ A belagavi based industry needs an automatic or semi-automatic loading & unloadi
 |01|Should the machine be automatic or semi-automatic?|The machine should be semi-automatic|Objective|
 |02|Machine should be portable or fixed|The machine shoulc be portable|Objective|
 |03|What should be the specific work for the machine|Loading and unloading|Function|
-|04|What should be the budget of the machine|less than 3000/-|Constraint|
+|04|What should be the budget of the machine|less than Rs 3000/-|Constraint|
 |05|At a time how many products should be loaded|One at a time|Constraint|
-|06|What should be the size of the machine?|2ft X 2ft|Contraint|
+|06|What should be the size of the machine?|2ft X 2ft  X 2ft|Contraint|
 |07|It should be user-friendly or not?|Yes|Objective|
 |08|Do you need any indiaction for work in process?|Yes|Function|
 |09|Do you need any obsctele detection sysytem?|Yes|Function|
@@ -24,7 +24,7 @@ A belagavi based industry needs an automatic or semi-automatic loading & unloadi
 |1.|Weight of machine|It should be easy to carry and transportable|
 |2.|Number of operations|The machine should work fine for atleast 20-25 attempts|
 |3.|Cost|Machine should be built with minimum budget|
-|4.|No. of load and unload to be done|
+|4.|No. of load and unload to be done|0ne unit per time
 |5.|Materials to be used|Acrylic|
 
 # 1.3 Identifying Client's Objectives
