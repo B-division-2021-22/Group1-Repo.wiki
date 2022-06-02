@@ -47,7 +47,7 @@ Step 1:Prepare a list of design constraints
 |01|Machine should be less weighted|
 |02|Cost of the machine should be within 3000/-|
 |03|Dimesnions 2 cubic feet|
-|04|
+|04|The weight of the machine should be 1kg|
 
 ## Problem defintion version 1.2:-
 Design a semi-automatic loading and unloading machine which is able to do accurate loading and unloading process,which is portable and user-friendly.Machine must not exceed volume of 2 cubic feet,budget to buid should not exceed Rs.3000.
