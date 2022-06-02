@@ -15,7 +15,7 @@ A Belagavi based industry needs an automatic or semi-automatic loading & unloadi
 |06|What should be the size of the machine?|2ft X 2ft  X 2ft|Contraint|
 |07|It should be user-friendly or not?|Yes|Objective|
 |08|Do you need any indiaction for work in process?|Yes|Function|
-|09|Do you need any obsctele detection sysytem?|Yes|Function|
+|09|Do you need any obsctele detection system?|Yes|Function|
 |10|what should be maximum weight of machine|1kg|constraint|
 # 1.2 Basic Survey and Requirements
                  Table 2:Observation from a literature survey
@@ -60,3 +60,5 @@ Step 1:Prepare a list of design functions
 |----|---------|
 |01|Loading and Unloading|
 |02|Should have an inclination for easy passing of product|
+|03|Should have an indication for work in process|
+|04|Should have obstacle detection system|
