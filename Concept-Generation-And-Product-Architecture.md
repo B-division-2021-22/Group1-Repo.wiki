@@ -7,7 +7,8 @@
 |03|Indication of work in progress|
 
 2.2 Function tree
-|![WhatsApp Image 2022-05-31 at 10 01 03 AM](https://user-images.githubusercontent.com/105427602/171614361-2788cab4-f518-4124-aeb3-a3409dcf8601.jpeg)|
+
+<img scr="https://user-images.githubusercontent.com/105427602/171614361-2788cab4-f518-4124-aeb3-a3409dcf8601.jpg" width="500" height="500">
 
 2.4 Sub Systems Identified
 1. Loading unit
