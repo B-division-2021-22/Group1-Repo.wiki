@@ -60,5 +60,4 @@ Step 1:Prepare a list of design functions
 |----|---------|
 |01|Loading and Unloading|
 |02|Should have an inclination for easy passing of product|
-|03|Should have an indication for work in process|
-|04|Should have obstacle detection system|
+|03|Should have obstacle detection system|
