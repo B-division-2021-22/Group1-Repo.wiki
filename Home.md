@@ -59,5 +59,5 @@ Step 1:Prepare a list of design functions
 |slno|Functions|
 |----|---------|
 |01|Loading and Unloading|
-|02|Should have an inclination for easy passing of product|
-|03|Should have obstacle detection system|
+|02|Should have obstacle detection system|
+|03|Indication of work in progress|
