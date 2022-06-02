@@ -1,4 +1,4 @@
-# 2.Concepotual design
+# 2.Concepotual Design
 2.1 Establishing Functions
 |SI.NO|Functions|
 |-----|---------|
