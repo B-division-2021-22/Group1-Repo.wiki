@@ -50,7 +50,7 @@ Step 1:Prepare a list of design constraints
 |04|The weight of the machine should be 1kg|
 
 ## Problem defintion version 1.2:-
-Design a semi-automatic loading and unloading machine which is able to do accurate loading and unloading process,which is portable and user-friendly.Machine must not exceed volume of 2 cubic feet,budget to buid should not exceed Rs.3000.
+Design a semi-automatic loading and unloading machine which is able to do accurate loading and unloading process,which is portable and user-friendly.Machine must not exceed volume of 2 cubic feet,budget to build should not exceed Rs.3000.
 
 ## 1.5 Establish Functions
 Step 1:Prepare a list of design functions
@@ -62,4 +62,4 @@ Step 1:Prepare a list of design functions
 |02|Should have obstacle detection system|
 |03|Indication of work in progress|
  ## Problem definition version 1.3:-
- Design a semi-automatic loading and unloading machine which is able accurating loading and unloading , machine have obstacle detection system and it have indication of wrok in progress using of LID light.Machine is portable and user friendly.  
+ Design a semi-automatic loading and unloading machine which is able accurating loading and unloading , machine have obstacle detection system and it have indication of wrok in progress using of LID light.Machine is portable and user friendly.Machine must not exceed volume of 2 cubic feet,bedget to build should not exceed Rs.3000.
