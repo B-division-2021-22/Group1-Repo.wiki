@@ -8,15 +8,15 @@ A Belagavi based industry needs an automatic or semi-automatic loading & unloadi
 |slno|Questions|Answer|Objection/Function/Constraints|
 |----|---------|------|------------------------------|
 |01|Should the machine be automatic or semi-automatic?|The machine should be semi-automatic|Objective|
-|02|Machine should be portable or fixed|The machine shoulc be portable|Objective|
-|03|What should be the specific work for the machine|Loading and unloading|Function|
-|04|What should be the budget of the machine|less than Rs 3000/-|Constraint|
-|05|At a time how many products should be loaded|One at a time|Constraint|
+|02|Machine should be portable or fixed?|The machine should be portable|Objective|
+|03|What should be the specific work for the machine?|Loading and unloading|Function|
+|04|What should be the budget of the machine ?|less than Rs 3000/-|Constraint|
+|05|At a time how many products should be loaded?|One at a time|Constraint|
 |06|What should be the size of the machine?|2ft X 2ft  X 2ft|Contraint|
 |07|It should be user-friendly or not?|Yes|Objective|
 |08|Do you need any indiaction for work in process?|Yes|Function|
-|09|Do you need any obsctele detection system?|Yes|Function|
-|10|what should be maximum weight of machine|1kg|constraint|
+|09|Do you need any obstecle detection system?|Yes|Function|
+|10|what should be maximum weight of machine?|1kg|constraint|
 # 1.2 Basic Survey and Requirements
                  Table 2:Observation from a literature survey
 |slno|Observation from surveys|Requirements|
@@ -61,3 +61,5 @@ Step 1:Prepare a list of design functions
 |01|Loading and Unloading|
 |02|Should have obstacle detection system|
 |03|Indication of work in progress|
+ ## Problem definition version 1.3:-
+ Design a semi-automatic loading and unloading machine which is able accurating loading and unloading , machine have obstacle detection system and it have indication of wrok in progress using of LID light.Machine is portable and user friendly.  
