@@ -4,8 +4,8 @@
      M1=is mass of load
 
      T=F1*r*Fos
-     r is radious of pulley
-     Fos is factor of safty
+     r is radius of pulley
+     Fos is factor of safety
      M=M1/2=0.3/2=0.15
     
      F=0.3*0.15*9.8
@@ -21,8 +21,8 @@
      M1=is mass of load
 
      T=F1*r*Fos
-     r is radious of pulley
-     Fos is factor of safty
+     r is radius of pulley
+     Fos is factor of safety
      M=M1/2=0.3/2=0.15
     
      F=0.3*0.15*9.8
@@ -46,3 +46,7 @@
      T3=0.882*1.5*0.3
        =0.396Nm
        =396mNm
+rpm of DC motor=3.5rpm
+
+
+
