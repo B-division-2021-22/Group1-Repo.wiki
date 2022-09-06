@@ -13,7 +13,8 @@
      And
      T1=0.441*1.5*0.3
        =0.204Nm
-       =205mNm
+       =205*10^-3Nm
+rpm of the stepper motor is 4.4kg cm
 
 ### Force and torque for second motor
      F=mu*M1*g
@@ -30,7 +31,8 @@
      And
      T2=0.441*1.5*0.3
        =0.204Nm
-       =205mNm
+       =205*10^-3Nm
+rpm of the stepper motor 4.4 kg cm
 
 ### Force and torque for third motor
      F=mu*M1*g
@@ -45,7 +47,7 @@
      And
      T3=0.882*1.5*0.3
        =0.396Nm
-       =396mNm
+       =396*10^-3Nm
 rpm of DC motor=3.5rpm
 
 
